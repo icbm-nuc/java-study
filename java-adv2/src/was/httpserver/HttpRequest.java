@@ -78,7 +78,7 @@ public class HttpRequest {
     }
 
     public String getParameter (String name) {
-        return headers.get(name);
+        return queryParameters.get(name);
     }
 
     @Override
